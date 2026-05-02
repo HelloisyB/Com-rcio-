@@ -1,0 +1,112 @@
+<!-- ADMIN.HTML -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel Administrativo - PABEDU</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <!-- TOPO -->
+  <header class="hero">
+    <div class="overlay">
+      <h1>PABEDU</h1>
+      <h2 class="subtitulo">Painel Administrativo</h2>
+      <p>Gerencie sua loja 💼</p>
+
+      <a href="index.html">
+        <button>VOLTAR AO INÍCIO</button>
+      </a>
+    </div>
+  </header>
+
+
+  <!-- PRODUTOS -->
+<section class="montador">
+  <h2>Gerenciar Produtos</h2>
+
+  <label for="nomeProduto">Nome do Produto:</label>
+  <input type="text" id="nomeProduto" placeholder="Ex: Copo Ninho com Morango">
+
+  <label for="categoriaProduto">Categoria:</label>
+  <select id="categoriaProduto">
+    <option>Monte seu Açaí</option>
+    <option>Copos Prontos</option>
+    <option>Shakes</option>
+    <option>Marmitas</option>
+  </select>
+
+  <label for="precoProduto">Preço:</label>
+  <input type="number" id="precoProduto" placeholder="Ex: 18.99">
+
+  <div class="resumo">
+    <button onclick="salvarProduto()">SALVAR PRODUTO</button>
+  </div>
+</section>
+
+<!-- LISTA -->
+<section class="menu-principal">
+  <h2>Produtos Cadastrados</h2>
+
+  <div id="listaProdutos" class="grid"></div>
+</section>
+
+  <!-- PROMOÇÕES -->
+  <section class="promocao">
+    <h2>Gerenciar Promoções</h2>
+
+    <div class="promo-card">
+      <h3>🎟️ Criar ou editar cupons</h3>
+      <p>Descontos, porcentagens e promoções especiais.</p>
+    </div>
+  </section>
+
+  <!-- PEDIDOS -->
+  <section class="status">
+    <h2>Controle de Pedidos</h2>
+
+    <div class="status-grid">
+      <div class="status-card">📩 Novos Pedidos</div>
+      <div class="status-card">🍨 Em Preparo</div>
+      <div class="status-card">🛵 Saiu para Entrega</div>
+      <div class="status-card">✅ Finalizados</div>
+    </div>
+  </section>
+
+  <!-- CONFIGURAÇÕES -->
+  <section class="diferenciais">
+    <h2>Configurações da Loja</h2>
+
+    <div class="diferenciais-container">
+      <div class="diferencial-item">
+        <h3>📍 Endereço</h3>
+        <p>Atualize localização da loja.</p>
+      </div>
+
+      <div class="diferencial-item">
+        <h3>🕒 Horário</h3>
+        <p>Defina funcionamento.</p>
+      </div>
+
+      <div class="diferencial-item">
+        <h3>💳 Pagamentos</h3>
+        <p>PIX, cartão e taxas.</p>
+      </div>
+
+      <div class="diferencial-item">
+        <h3>📱 Redes Sociais</h3>
+        <p>Instagram e WhatsApp.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <p>💼 Controle total da PABEDU</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

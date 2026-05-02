@@ -1,0 +1,90 @@
+<!-- PEDIDO.HTML -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seu Pedido - PABEDU</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <!-- TOPO -->
+  <header class="hero">
+    <div class="overlay">
+      <h1>PABEDU</h1>
+      <h2 class="subtitulo">Seu Pedido</h2>
+      <p>Revise e finalize 💜</p>
+
+      <a href="cardapio.html">
+        <button>VOLTAR AO CARDÁPIO</button>
+      </a>
+    </div>
+  </header>
+
+  <!-- RESUMO -->
+  <section class="pedido-resumo">
+    <h2>Resumo do Pedido</h2>
+
+    <div class="promo-card">
+      <h3>🍧 Produto selecionado</h3>
+      <p>Itens, adicionais e valores definidos conforme seleção do cliente</p>
+    </div>
+  </section>
+
+  <!-- ENTREGA -->
+  <section class="montador">
+    <h2>Entrega ou Retirada</h2>
+
+    <label>
+      <input type="radio" name="entrega"> Retirada no local
+    </label>
+
+    <label>
+      <input type="radio" name="entrega"> Entrega
+    </label>
+
+    <label for="endereco">Endereço:</label>
+    <input type="text" id="endereco" placeholder="Digite seu endereço">
+
+    <label for="taxa">Taxa de entrega:</label>
+    <input type="text" id="taxa" placeholder="Definida pelo administrador" disabled>
+  </section>
+
+  <!-- PAGAMENTO -->
+  <section class="montador">
+    <h2>Forma de Pagamento</h2>
+
+    <label>
+      <input type="radio" name="pagamento"> PIX
+    </label>
+
+    <label>
+      <input type="radio" name="pagamento"> Cartão
+    </label>
+
+    <label>
+      <input type="radio" name="pagamento"> Dinheiro
+    </label>
+
+    <div class="promo-card">
+      <p>🔑 Chave PIX definida pelo administrador</p>
+    </div>
+  </section>
+
+  <!-- TOTAL -->
+  <section class="promocao">
+    <div class="promo-card">
+      <h3>🛒 Total Final: R$ --,--</h3>
+      <button>CONFIRMAR PEDIDO</button>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <p>📦 Seu pedido será enviado ao sistema do administrador</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

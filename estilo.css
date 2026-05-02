@@ -1,0 +1,163 @@
+/* LOGIN PREMIUM */
+
+body.login-page {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #240046, #7b2cbf, #c77dff);
+  min-height: 100vh;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+/* BOTÃO ADMIN */
+.login-page .admin-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  color: white;
+  text-decoration: none;
+  background: rgba(255,255,255,0.15);
+  padding: 10px 18px;
+  border-radius: 30px;
+  font-size: 0.9rem;
+  transition: 0.3s;
+}
+
+.login-page .admin-btn:hover {
+  background: rgba(255,255,255,0.3);
+}
+
+/* TELA */
+.login-page .login-fullscreen {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+/* MARCA */
+.login-page .login-brand {
+  text-align: center;
+  max-width: 400px;
+}
+
+.login-page .login-brand .logo {
+  width: 130px;
+  margin-bottom: 20px;
+}
+
+.login-page .login-brand h1 {
+  font-size: 4rem;
+  margin: 0;
+}
+
+.login-page .login-brand h2 {
+  font-size: 2rem;
+  margin: 10px 0;
+  font-weight: normal;
+}
+
+.login-page .login-brand p {
+  font-size: 1.3rem;
+  opacity: 0.9;
+}
+
+/* CAIXA LOGIN */
+.login-page .login-box {
+  background: rgba(0,0,0,0.35);
+  backdrop-filter: blur(12px);
+  padding: 40px;
+  border-radius: 25px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+}
+
+.login-page .login-box h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.login-page .login-box p {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #ddd;
+}
+
+.login-page .login-box label {
+  display: block;
+  margin-bottom: 8px;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.login-page .login-box input {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+/* BOTÕES */
+.login-page .login-box button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  background: white;
+  color: #7b2cbf;
+  transition: 0.3s;
+}
+
+.login-page .login-box button:hover {
+  transform: scale(1.02);
+}
+
+.login-page .btn-secundario {
+  background: transparent !important;
+  border: 2px solid white !important;
+  color: white !important;
+}
+
+/* VOLTAR */
+.login-page .voltar {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  color: white;
+  text-decoration: none;
+}
+
+/* FOOTER */
+.login-page .login-footer {
+  text-align: center;
+  padding: 15px;
+  background: rgba(0,0,0,0.25);
+  font-size: 0.9rem;
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+  .login-page .login-fullscreen {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .login-page .login-brand h1 {
+    font-size: 3rem;
+  }
+
+  .login-page .login-brand h2 {
+    font-size: 1.5rem;
+  }
+}

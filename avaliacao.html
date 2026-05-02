@@ -1,0 +1,65 @@
+<!-- AVALIACAO.HTML -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Avaliação - PABEDU</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <!-- TOPO -->
+  <header class="hero">
+    <div class="overlay">
+      <h1>PABEDU</h1>
+      <h2 class="subtitulo">Avalie seu Pedido</h2>
+      <p>Sua opinião faz a diferença 💜</p>
+
+      <a href="status.html">
+        <button>VOLTAR AO STATUS</button>
+      </a>
+    </div>
+  </header>
+
+  <!-- AVALIAÇÃO -->
+  <section class="montador">
+    <h2>Como foi sua experiência?</h2>
+
+    <!-- ESTRELAS -->
+    <label>⭐ Avaliação:</label>
+
+    <div class="adicionais">
+      <label><input type="radio" name="estrela"> ⭐</label>
+      <label><input type="radio" name="estrela"> ⭐⭐</label>
+      <label><input type="radio" name="estrela"> ⭐⭐⭐</label>
+      <label><input type="radio" name="estrela"> ⭐⭐⭐⭐</label>
+      <label><input type="radio" name="estrela"> ⭐⭐⭐⭐⭐</label>
+    </div>
+
+    <!-- COMENTÁRIO -->
+    <label for="comentario">📝 Deixe seu comentário:</label>
+    <textarea id="comentario" placeholder="Conte como foi seu pedido..."></textarea>
+
+    <!-- ENVIO -->
+    <div class="resumo">
+      <button>ENVIAR AVALIAÇÃO</button>
+    </div>
+  </section>
+
+  <!-- AGRADECIMENTO -->
+  <section class="promocao">
+    <div class="promo-card">
+      <h3>💜 Obrigado!</h3>
+      <p>Sua avaliação ajuda a melhorar a experiência PABEDU.</p>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <p>🌟 Sua opinião é muito importante</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

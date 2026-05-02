@@ -1,0 +1,57 @@
+<!-- LOGIN.HTML -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PABEDU - Entrar</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body class="login-page">
+
+  <!-- BOTÃO ADMIN DISCRETO -->
+  <a href="admin-login.html" class="admin-btn">👑 Administrador</a>
+
+  <!-- TELA COMPLETA -->
+  <main class="login-fullscreen">
+
+    <!-- LADO VISUAL / MARCA -->
+    <section class="login-brand">
+      <img src="logo.png" alt="Logo PABEDU" class="logo">
+      <h1>PABEDU</h1>
+      <h2>Açaíteria</h2>
+      <p>Sabor que vicia 💜</p>
+    </section>
+
+    <!-- LADO LOGIN -->
+    <section class="login-box">
+      <h2>Bem-vindo 💜</h2>
+      <p>Crie sua conta ou entre para pedir seu açaí</p>
+
+      <label for="nomeCliente">Nome</label>
+      <input type="text" id="nomeCliente" placeholder="Seu nome">
+
+      <label for="telefoneCliente">Telefone</label>
+      <input type="text" id="telefoneCliente" placeholder="Seu telefone">
+
+      <label for="senhaCliente">Senha</label>
+      <input type="password" id="senhaCliente" placeholder="Sua senha">
+
+      <!-- BOTÕES -->
+      <button onclick="criarContaCliente()">CRIAR CONTA</button>
+      <button onclick="loginCliente()" class="btn-secundario">ENTRAR</button>
+
+      <!-- LINK -->
+      <a href="index.html" class="voltar">← Voltar ao início</a>
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="login-footer">
+    <p>🔐 Segurança | 📍 PABEDU Açaíteria | 💜 Sua experiência começa aqui</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

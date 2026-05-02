@@ -1,0 +1,87 @@
+<!-- MONTE.HTML -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monte Seu Açaí - PABEDU</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <!-- TOPO -->
+  <header class="hero">
+    <div class="overlay">
+      <h1>PABEDU</h1>
+      <h2 class="subtitulo">Monte Seu Açaí</h2>
+      <p>Personalize sua experiência 💜</p>
+
+      <a href="cardapio.html">
+        <button>VOLTAR AO PRINCIPAL</button>
+      </a>
+    </div>
+  </header>
+
+  <!-- MONTADOR -->
+  <section class="montador">
+    <h2>Monte seu pedido</h2>
+
+    <!-- TAMANHO -->
+    <label for="tamanho">1️⃣ Escolha o tamanho:</label>
+    <select id="tamanho">
+      <option>Selecione</option>
+      <option>330ml</option>
+      <option>550ml</option>
+      <option>700ml</option>
+      <option>1100ml Marmita</option>
+    </select>
+
+    <!-- TIPO -->
+    <label for="tipoAcai">2️⃣ Escolha seu açaí:</label>
+    <select id="tipoAcai">
+      <option>Selecione</option>
+      <option>Opções definidas pelo administrador</option>
+    </select>
+
+    <!-- ADICIONAIS -->
+    <h3>3️⃣ Escolha seus adicionais:</h3>
+
+    <div class="adicionais">
+      <label><input type="checkbox"> Adicionais definidos pelo administrador</label>
+    </div>
+
+    <!-- CUPOM -->
+    <label for="cupom">4️⃣ Cupom de desconto:</label>
+    <input type="text" id="cupom" placeholder="Digite seu cupom">
+
+    <!-- OBSERVAÇÃO -->
+    <label for="observacao">5️⃣ Observações do pedido:</label>
+    <textarea id="observacao" placeholder="Ex: menos granola, extra morango..."></textarea>
+
+    <!-- RESUMO -->
+    <div class="resumo">
+      <h3>🛒 Total: R$ --,--</h3>
+      <button>ADICIONAR AO PEDIDO</button>
+    </div>
+  </section>
+
+  <!-- STATUS -->
+  <section class="status">
+    <h2>Status do Pedido</h2>
+
+    <div class="status-grid">
+      <div class="status-card">📩 Pedido Recebido</div>
+      <div class="status-card">🍨 Em Preparo</div>
+      <div class="status-card">🛵 Saiu para Entrega</div>
+      <div class="status-card">✅ Confirmar Entrega</div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <p>💜 Personalizado do seu jeito</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
